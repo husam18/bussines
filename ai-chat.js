@@ -100,18 +100,18 @@ function getReply(question) {
   }
 
   if (/\b(contact|email|phone|call|talk|speak|reach|get in touch|quote|proposal)\b/.test(text)) {
-    return "Email cleanwebsiteweb@gmail.com or call +31643190569. You can also use the Contact page to tell us about your project.";
+    return "Email easyflowwebsite@gmail.com or call +31643190569. You can also use the Contact page to tell us about your project.";
   }
 
   if (/\b(where|location|based|country|ireland|netherlands)\b/.test(text)) {
-    return "The website describes the studio as independent, working in Ireland and beyond. For questions about your project, email cleanwebsiteweb@gmail.com.";
+    return "The website describes the studio as independent, working in Ireland and beyond. For questions about your project, email easyflowwebsite@gmail.com.";
   }
 
   if (/\b(thank|thanks|bye|goodbye)\b/.test(text)) {
     return "You’re welcome! If you have another question, I’m here to help.";
   }
 
-  return "I can answer common questions about services, starting prices, project steps, hosting, and contact details. For anything else, email cleanwebsiteweb@gmail.com or visit the Contact page.";
+  return "I can answer common questions about services, starting prices, project steps, hosting, and contact details. For anything else, email easyflowwebsite@gmail.com or visit the Contact page.";
 }
 
 aiLauncher.addEventListener("click", () => setChatOpen(aiPanel.hidden));
