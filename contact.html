@@ -112,7 +112,7 @@
           <div class="contact-details">
             <div>
               <span class="contact-label" data-i18n="emailLabel">Email</span>
-              <a href="mailto:easyflowwebsite@gmail.com">easyflowwebsite@gmail.com</a>
+              <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=easyflowwebsite%40gmail.com" target="_blank" rel="noopener noreferrer">easyflowwebsite@gmail.com</a>
             </div>
             <div>
               <span class="contact-label" data-i18n="phoneLabel">Phone</span>
@@ -133,13 +133,7 @@
           <h2 data-i18n="formTitle">Project enquiry</h2>
           <p class="form-intro" data-i18n="requiredNote">Fields marked with * are required.</p>
 
-          <!-- This demo uses mailto and opens the visitor's email application.
-               Use a form service or server-side handler for online submissions. -->
-          <form
-            class="contact-form"
-            action="mailto:easyflowwebsite@gmail.com"
-            method="post"
-            enctype="text/plain">
+          <form class="contact-form" id="contact-form">
 
             <div class="form-row">
               <label for="name">
@@ -204,12 +198,11 @@
             </label>
 
             <p class="form-help" data-i18n="formHelp">
-              This demo form opens your email application. To receive enquiries
-              directly through the website, connect a form service or backend.
+              This opens a Gmail draft with your details. Review it and press Send in Gmail.
             </p>
 
             <button class="button" type="submit">
-              <span data-i18n="submitButton">Prepare email</span>
+              <span data-i18n="submitButton">Continue with Gmail</span>
               <span aria-hidden="true">↗</span>
             </button>
           </form>
@@ -226,7 +219,7 @@
             <span data-i18n="ctaTitle2">away.</span>
           </h2>
         </div>
-        <a class="button button-light" href="mailto:easyflowwebsite@gmail.com">
+        <a class="button button-light" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=easyflowwebsite%40gmail.com" target="_blank" rel="noopener noreferrer">
           <span data-i18n="ctaButton">Email the studio</span>
           <span aria-hidden="true">↗</span>
         </a>
@@ -243,7 +236,7 @@
         </a>
         <p data-i18n="footerText">Websites and digital support for growing businesses.</p>
       </div>
-      <a class="footer-email" href="mailto:easyflowwebsite@gmail.com">easyflowwebsite@gmail.com</a>
+      <a class="footer-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=easyflowwebsite%40gmail.com" target="_blank" rel="noopener noreferrer">easyflowwebsite@gmail.com</a>
       <a class="footer-email" href="tel:+31643190569">+31643190569</a>
     </div>
 
@@ -275,8 +268,8 @@
         timelineLabel:"When would you like to get started?", timelinePlaceholder:"Choose a timeframe", timelineASAP:"As soon as possible",
         timelineMonths:"Within 1–2 months", timelineLater:"Later this year", timelineExploring:"I’m just exploring",
         messageLabel:"Tell us about your project", messagePlaceholder:"What does your business do, and what would you like the website to help you achieve?",
-        formHelp:"This demo form opens your email application. To receive enquiries directly through the website, connect a form service or backend.",
-        submitButton:"Prepare email", ctaEyebrow:"Prefer email?", ctaTitle1:"We’re one message", ctaTitle2:"away.", ctaButton:"Email the studio",
+        formHelp:"This opens a Gmail draft with your details. Review it and press Send in Gmail.",
+        submitButton:"Continue with Gmail", ctaEyebrow:"Prefer email?", ctaTitle1:"We’re one message", ctaTitle2:"away.", ctaButton:"Email the studio",
         footerText:"Websites and digital support for growing businesses."
       },
 
@@ -295,7 +288,8 @@
         timelineLabel:"Wanneer wil je beginnen?", timelinePlaceholder:"Kies een periode", timelineASAP:"Zo snel mogelijk",
         timelineMonths:"Binnen 1–2 maanden", timelineLater:"Later dit jaar", timelineExploring:"Ik ben me nog aan het oriënteren",
         messageLabel:"Vertel ons over je project", messagePlaceholder:"Wat doet je bedrijf en wat wil je met de website bereiken?",
-        formHelp:"Dit demoformulier opent je e-mailprogramma. Koppel een formulierdienst of backend om aanvragen rechtstreeks via de website te ontvangen.",
+        formHelp:"Dit opent een Gmail-concept met je gegevens. Controleer het en klik op Verzenden in Gmail.",
+        submitButton:"Doorgaan met Gmail",
         submitButton:"E-mail voorbereiden", ctaEyebrow:"Liever e-mail?", ctaTitle1:"We zijn maar één bericht", ctaTitle2:"van je verwijderd.", ctaButton:"E-mail het studio",
         footerText:"Websites en digitale ondersteuning voor groeiende bedrijven."
       },
@@ -315,7 +309,8 @@
         timelineLabel:"Wann möchten Sie starten?", timelinePlaceholder:"Zeitraum auswählen", timelineASAP:"So bald wie möglich",
         timelineMonths:"Innerhalb von 1–2 Monaten", timelineLater:"Später in diesem Jahr", timelineExploring:"Ich informiere mich erst einmal",
         messageLabel:"Erzählen Sie uns von Ihrem Projekt", messagePlaceholder:"Was macht Ihr Unternehmen und was soll Ihre Website erreichen?",
-        formHelp:"Dieses Demoformular öffnet Ihr E-Mail-Programm. Für Anfragen direkt über die Website benötigen Sie einen Formulardienst oder ein Backend.",
+        formHelp:"Dadurch wird ein Gmail-Entwurf mit Ihren Angaben geöffnet. Prüfen Sie ihn und klicken Sie in Gmail auf Senden.",
+        submitButton:"Mit Gmail fortfahren",
         submitButton:"E-Mail vorbereiten", ctaEyebrow:"Lieber per E-Mail?", ctaTitle1:"Wir sind nur eine Nachricht", ctaTitle2:"entfernt.", ctaButton:"Studio per E-Mail kontaktieren",
         footerText:"Websites und digitale Unterstützung für wachsende Unternehmen."
       },
@@ -335,7 +330,8 @@
         timelineLabel:"Quand souhaitez-vous commencer ?", timelinePlaceholder:"Choisissez une période", timelineASAP:"Dès que possible",
         timelineMonths:"Dans 1 à 2 mois", timelineLater:"Plus tard cette année", timelineExploring:"Je me renseigne simplement",
         messageLabel:"Parlez-nous de votre projet", messagePlaceholder:"Quelle est l’activité de votre entreprise et que souhaitez-vous accomplir avec le site ?",
-        formHelp:"Ce formulaire de démonstration ouvre votre application de messagerie. Pour recevoir les demandes directement sur le site, connectez un service de formulaire ou un serveur.",
+        formHelp:"Un brouillon Gmail contenant vos informations va s’ouvrir. Vérifiez-le puis cliquez sur Envoyer dans Gmail.",
+        submitButton:"Continuer avec Gmail",
         submitButton:"Préparer l’e-mail", ctaEyebrow:"Vous préférez l’e-mail ?", ctaTitle1:"Nous sommes à un message", ctaTitle2:"de distance.", ctaButton:"Écrire au studio",
         footerText:"Sites web et accompagnement numérique pour les entreprises en croissance."
       },
@@ -355,7 +351,8 @@
         timelineLabel:"您希望什么时候开始？", timelinePlaceholder:"选择时间范围", timelineASAP:"尽快开始",
         timelineMonths:"1 至 2 个月内", timelineLater:"今年晚些时候", timelineExploring:"目前只是了解一下",
         messageLabel:"介绍一下您的项目", messagePlaceholder:"您的业务是什么？您希望网站帮助实现什么目标？",
-        formHelp:"此演示表单会打开您的电子邮件应用。如需直接通过网站接收咨询，请连接表单服务或后端程序。",
+        formHelp:"这会打开一封已填入您信息的 Gmail 草稿。请检查内容并在 Gmail 中点击发送。",
+        submitButton:"继续使用 Gmail",
         submitButton:"准备电子邮件", ctaEyebrow:"更喜欢发邮件？", ctaTitle1:"只需发送一条消息", ctaTitle2:"即可联系到我们。", ctaButton:"给工作室发邮件",
         footerText:"为成长中的企业提供网站和数字支持。"
       },
@@ -375,11 +372,33 @@
         timelineLabel:"متى ترغب في البدء؟", timelinePlaceholder:"اختر إطارًا زمنيًا", timelineASAP:"في أقرب وقت ممكن",
         timelineMonths:"خلال شهر إلى شهرين", timelineLater:"في وقت لاحق من هذا العام", timelineExploring:"ما زلت أستكشف الخيارات",
         messageLabel:"أخبرنا عن مشروعك", messagePlaceholder:"ما طبيعة نشاطك التجاري، وما الذي ترغب أن يساعدك الموقع على تحقيقه؟",
-        formHelp:"يفتح نموذج العرض هذا تطبيق البريد الإلكتروني لديك. لاستقبال الاستفسارات مباشرة عبر الموقع، اربط خدمة نماذج أو نظامًا خلفيًا.",
+        formHelp:"سيتم فتح مسودة Gmail تحتوي على بياناتك. راجعها ثم اضغط على إرسال في Gmail.",
+        submitButton:"المتابعة باستخدام Gmail",
         submitButton:"تحضير البريد الإلكتروني", ctaEyebrow:"تفضل البريد الإلكتروني؟", ctaTitle1:"نحن على بُعد رسالة", ctaTitle2:"واحدة منك.", ctaButton:"راسل الاستوديو",
         footerText:"مواقع إلكترونية ودعم رقمي للشركات النامية."
       }
     };
+
+    document.getElementById("contact-form").addEventListener("submit", event => {
+      event.preventDefault();
+
+      const formData = new FormData(event.currentTarget);
+      const name = formData.get("Name");
+      const gmailUrl = new URL("https://mail.google.com/mail/");
+      gmailUrl.searchParams.set("view", "cm");
+      gmailUrl.searchParams.set("fs", "1");
+      gmailUrl.searchParams.set("to", "easyflowwebsite@gmail.com");
+      gmailUrl.searchParams.set("su", `Website enquiry${name ? ` from ${name}` : ""}`);
+      gmailUrl.searchParams.set(
+        "body",
+        [...formData.entries()]
+          .filter(([, value]) => String(value).trim())
+          .map(([key, value]) => `${key}: ${value}`)
+          .join("\n")
+      );
+
+      window.location.assign(gmailUrl.toString());
+    });
 
     const selector = document.getElementById("language-select");
 
